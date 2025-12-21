@@ -92,9 +92,12 @@ h2 {
 #navbar a {
     color: #f9fafb; margin: 0 8px;
 }
-
 #navbar a:hover {
     color: #93c5fd;
+}
+.navbar-toggle .icon-bar {
+  background-color: #f9fafb; /* default */
+  transition: background-color 0.3s ease;
 }
 
 /* FOOTER */
