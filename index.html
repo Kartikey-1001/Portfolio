@@ -6,31 +6,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <!-- CSS -->
     <link rel="stylesheet" href="css/bootstrap.min.css" />
     <link rel="stylesheet" href="css/ionicons.min.css" />
     <link rel="stylesheet" href="css/custom.css" />
   </head>
 
-  <style>
-    * {
-      scroll-behavior: smooth !important;
-    }
-    a {
-      text-decoration: none !important;
-    }
-  </style>
-
   <body>
-    <!-- NAVBAR -->
-    <nav
-      class="navbar navbar-default navbar-fixed-top clean-navbar"
-      id="navbar"
-    >
+    <nav class="navbar navbar-default navbar-fixed-top clean-navbar" id="navbar">
       <div class="container">
-        <!-- Navbar Header -->
         <div class="navbar-header">
-          <!-- Hamburger Button -->
           <button
             type="button"
             class="navbar-toggle collapsed"
@@ -44,321 +28,972 @@
             <span class="icon-bar"></span>
           </button>
 
-          <!-- Brand -->
-          <a class="navbar-brand" href="#intro">Kartikey Agrawal</a>
+          <a class="navbar-brand nav-tab" href="#home" data-section="home"
+            >Kartikey Agrawal</a
+          >
         </div>
 
-        <!-- Collapsible Menu -->
         <div class="collapse navbar-collapse" id="main-nav">
           <ul class="nav navbar-nav navbar-right">
-            <li><a href="#intro">Home</a></li>
-            <li><a href="#related-works">Work</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#certifications">Certifications</a></li>
+            <li>
+              <a class="nav-tab" href="#experience" data-section="experience"
+                >Experience</a
+              >
+            </li>
+            <li>
+              <a class="nav-tab" href="#projects" data-section="projects"
+                >Projects</a
+              >
+            </li>
+            <li>
+              <a class="nav-tab" href="#skills" data-section="skills">Skills</a>
+            </li>
+            <li>
+              <a
+                class="nav-tab"
+                href="#responsibility"
+                data-section="responsibility"
+                >Leadership</a
+              >
+            </li>
+            <!--
+            <li>
+              <a
+                class="nav-tab"
+                href="#certifications"
+                data-section="certifications"
+                >Certifications</a
+              >
+            </li>
+            -->
           </ul>
         </div>
       </div>
     </nav>
 
-    <!-- INTRO (HERO + ABOUT MERGED) -->
-    <section id="intro" style="margin-top: 100px">
-      <div class="container" style="display: flex">
-        <div
-          class="row align-items-center"
-          style="display: flex; justify-content: space-between"
-        >
-          <div class="col-md-7">
-            <h1>Kartikey Agrawal</h1>
-            <p class="subtitle">
-              ML Developer · AI/ML Enthusiast · Web Developer<br />
-              B.Tech ECE, NIT Silchar (2024-2028)
-            </p>
+    <main class="site-main">
+      <section id="home" class="portfolio-section active">
+        <div class="container">
+          <div class="hero-panel">
+            <div class="row intro-row">
+              <div class="col-md-7">
+                <p class="eyebrow">ECE Core + AI/ML Portfolio</p>
+                <h1>
+                  Exploring VLSI, embedded systems, and intelligent ML
+                  applications.
+                </h1>
+                <p class="subtitle">
+                  Kartikey Agrawal &middot; B.Tech ECE, NIT Silchar
+                  (2024-2028)
+                </p>
 
-            <p class="intro-text">
-              I am a second-year Electronics and Communication Engineering
-              undergraduate at <strong>NIT Silchar</strong>, with a strong
-              interest in
-              <strong>Machine Learning and Artificial Intelligence</strong>,
-              complemented by hands-on experience in
-              <strong>Web development.</strong>
-            </p>
+                <p class="intro-text">
+                  I am an Electronics and Communication Engineering
+                  undergraduate with a strong interest in ECE core domains like
+                  <strong>VLSI, embedded systems</strong>, digital electronics,
+                  and the applied side of
+                  <strong>Machine Learning and Artificial Intelligence</strong>.
+                </p>
 
-            <p class="intro-text" style="margin-bottom: 20px">
-              I enjoy working with data, building predictive models, and
-              applying deep learning techniques to solve real-world challenges.
-            </p>
+                <p class="intro-text">
+                  I like working at the intersection of software and hardware:
+                  turning messy data into useful models while also exploring
+                  how intelligent systems can connect with circuits,
+                  processors, sensors, and real-world devices.
+                </p>
 
-            <a href="/resume/Kartikey_resume.pdf" target="_blank" id="opt1"
-              >View Resume</a
-            >
-          </div>
+                <div class="hero-actions">
+                  <a
+                    href="resume/Resume_Kartikey Agrawal.pdf"
+                    target="_blank"
+                    class="btn-primary-clean"
+                    data-icon="fileText"
+                    >View Resume</a
+                  >
+                  <button
+                    type="button"
+                    class="btn-secondary-clean nav-tab"
+                    data-section="projects"
+                    data-icon="folderGit"
+                  >
+                    View Projects
+                  </button>
+                </div>
+              </div>
 
-          <div
-            class="col-md-5"
-            style="display: flex; justify-content: end; align-items: center"
-          >
-            <img
-              src="./img/kartikey.jpg"
-              alt="Kartikey Agrawal"
-              class="img-responsive profile-img"
-              style="
-                width: 40vw !important;
-                max-width: 300px;
-                border-radius: 5%;
-                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-              "
-            />
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- RELATED WORK -->
-    <section
-      id="related-works"
-      class="section"
-      style="background-color: #eef2f7; margin: 0"
-    >
-      <div class="container">
-        <h2 class="text-center">Related Work</h2>
-        <div class="row">
-          <div class="col-md-4">
-            <div class="card-simple">
-              <h4>Machine Learning</h4>
-              <p>
-                Supervised and unsupervised learning, model training, and
-                performance evaluation.
-              </p>
+              <div class="col-md-5 profile-column">
+                <div class="profile-frame">
+                  <img
+                    src="img/kartikey1.jpg"
+                    alt="Kartikey Agrawal"
+                    class="img-responsive profile-img"
+                  />
+                  <div class="profile-note">
+                    <span data-icon="cpu">ECE Core</span>
+                    <span data-icon="circuit">VLSI</span>
+                    <span data-icon="microchip">Embedded Systems</span>
+                    <span data-icon="brain">AI/ML</span>
+                  </div>
+                </div>
+              </div>
             </div>
-          </div>
-          <div class="col-md-4">
-            <div class="card-simple">
-              <h4>Deep Learning</h4>
-              <p>Neural networks, CNNs, and optimization techniques.</p>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="card-simple">
-              <h4>Data Science</h4>
-              <p>Data analysis, feature engineering, and data visualization.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- PROJECTS -->
-    <section id="projects" class="section">
-      <div class="container">
-        <h2 class="text-center">Projects</h2>
-        <div class="row">
-          <div class="col-md-6">
-            <div class="card-simple">
-              <h4>Handwritten Summarizer</h4>
-              <p>
-                Extracting and querying information from scanned and handwritten
-                documents.
-              </p>
-              <a
-                href="https://github.com/Kartikey-1001/Handwritten-Summarizer"
-                target="_blank"
-                id="opt2"
-                class="btn btn-default btn-sm"
-                >View</a
-              >
+            <div class="metric-strip">
+              <div>
+                <span class="stat-icon" data-icon="folderGit"></span>
+                <p>
+                  <strong>4</strong>
+                  <span>Featured Projects</span>
+                </p>
+              </div>
+              <div>
+                <span class="stat-icon" data-icon="briefcase"></span>
+                <p>
+                  <strong>1</strong>
+                  <span>Industry Internship</span>
+                </p>
+              </div>
+              <div>
+                <span class="stat-icon" data-icon="brain"></span>
+                <p>
+                  <strong>5</strong>
+                  <span>Focus Areas</span>
+                </p>
+              </div>
             </div>
           </div>
 
-          <div class="col-md-6">
-            <div class="card-simple">
-              <h4>Flow State Classification</h4>
-              <p>
-                Understanding and detecting user productivity states using
-                behavioral data.
-              </p>
-              <a
-                href="https://github.com/Kartikey-1001/Flow-State-Classification-MVP"
-                target="_blank"
-                id="opt2"
-                class="btn btn-default btn-sm"
-                >View</a
-              >
-            </div>
+          <div class="section-heading home-heading">
+            <p class="eyebrow">Related Work</p>
+            <h2>Core & AI Focus</h2>
           </div>
 
-          <div class="col-md-6 col-md-offset-3">
-            <div class="card-simple">
-              <h4>Weather Prediction Model</h4>
-              <p>
-                ML-based system for predicting temperature, humidity, and
-                rainfall.
-              </p>
-              <a
-                href="https://github.com/Kartikey-1001/Weather-Prediction"
-                target="_blank"
-                id="opt2"
-                class="btn btn-default btn-sm"
-                >View</a
-              >
+          <div class="focus-pyramid">
+            <div class="row row-centered focus-row-top">
+              <div class="col-md-6">
+                <article class="focus-card">
+                  <span class="card-icon" data-icon="circuit"></span>
+                  <h4>VLSI</h4>
+                  <p>
+                    Digital design, CMOS fundamentals, verification workflows, and
+                    silicon-aware thinking for reliable hardware systems.
+                  </p>
+                </article>
+              </div>
+              <div class="col-md-6">
+                <article class="focus-card">
+                  <span class="card-icon" data-icon="microchip"></span>
+                  <h4>Embedded Systems</h4>
+                  <p>
+                    Microcontrollers, sensors, real-time interfaces, and firmware
+                    foundations for connected electronic systems.
+                  </p>
+                </article>
+              </div>
             </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SKILLS -->
-    <section
-      id="skills"
-      class="section"
-      style="background-color: #eef2f7; margin: 0"
-    >
-      <div class="container">
-        <h2 class="text-center">Skills</h2>
-
-        <div class="row">
-          <!-- LEFT COLUMN -->
-          <div class="col-md-6">
-            <div class="skill-block">
-              <h4>Programming Languages</h4>
-              <p>C, C++, Python, SQL, JavaScript</p>
-            </div>
-
-            <div class="skill-block">
-              <h4>Machine Learning Algorithms</h4>
-              <p>
-                Logistic Regression, Random Forest, Support Vector Machine (SVM)
-              </p>
-            </div>
-
-            <div class="skill-block">
-              <h4>Deep Learning</h4>
-              <p>CNN, LSTM, TensorFlow, PyTorch</p>
-            </div>
-          </div>
-
-          <!-- RIGHT COLUMN -->
-          <div class="col-md-6">
-            <div class="skill-block">
-              <h4>Data Processing & Analysis</h4>
-              <p>Pandas, NumPy, Feature Engineering</p>
-            </div>
-
-            <div class="skill-block">
-              <h4>Model Evaluation</h4>
-              <p>Confusion Matrix, Cross-Validation</p>
-            </div>
-
-            <div class="skill-block">
-              <h4>Web Development & Deployment</h4>
-              <p>React.js, Flask, FastAPI, Model APIs, Streamlit, Vercel</p>
+            <div class="row row-centered">
+              <div class="col-md-4">
+                <article class="focus-card">
+                  <span class="card-icon" data-icon="brain"></span>
+                  <h4>Machine Learning</h4>
+                  <p>
+                    Supervised and unsupervised learning, model training, and
+                    performance evaluation.
+                  </p>
+                </article>
+              </div>
+              <div class="col-md-4">
+                <article class="focus-card">
+                  <span class="card-icon" data-icon="cpu"></span>
+                  <h4>Deep Learning</h4>
+                  <p>
+                    Neural networks, CNNs, LSTMs, and optimization workflows for applied AI problems.
+                  </p>
+                </article>
+              </div>
+              <div class="col-md-4">
+                <article class="focus-card">
+                  <span class="card-icon" data-icon="database"></span>
+                  <h4>Data Science</h4>
+                  <p>
+                    Data analysis, feature engineering, visualization, and
+                    experiment interpretation.
+                  </p>
+                </article>
+              </div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- POSITION OF RESPONSIBILITY -->
-    <section id="por" class="section">
-      <div class="container">
-        <h2 class="text-center">Position of Responsibility</h2>
-
-        <div class="row">
-          <div class="col-md-6">
-            <div class="card-simple">
-              <h4>Executive Member</h4>
-              <p>Machine Learning Club, NIT Silchar</p>
-            </div>
+      <section id="experience" class="portfolio-section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Experience</p>
+            <h2>Industry Work</h2>
           </div>
 
-          <div class="col-md-6">
-            <div class="card-simple">
-              <h4>Junior Literary & PR Member</h4>
-              <p>Electronics and Communication Society, NIT Silchar</p>
-            </div>
+          <div class="experience-list">
+            <article class="por-card">
+              <div class="por-date">May 2026 - June 2026</div>
+              <div class="por-body">
+                <div class="por-org-banner">
+                  <span>Industry Internship</span>
+                  <strong>Navayanta Solutions LLP</strong>
+                </div>
+                <div class="role-progression single-role">
+                  <div class="progress-role current">
+                    <span class="progress-dot"></span>
+                    <div>
+                      <h4>Intern</h4>
+                      <p class="por-org">May 2026 - June 2026</p>
+                    </div>
+                  </div>
+                </div>
+                <p>
+                  Completed a one-month internship focused on embedded systems development, 
+                  gaining hands-on experience in hardware bring-up, peripheral interfacing, 
+                  system integration, debugging, and industry-standard development practices.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="portfolio-section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Projects</p>
+            <h2>Selected Work</h2>
           </div>
 
-          <div class="col-md-6 col-md-offset-3">
-            <div class="card-simple">
-              <h4>Volunteer</h4>
-              <p>National Service Scheme, NIT Silchar</p>
+          <div class="row project-grid">
+            <div class="col-md-6">
+              <article class="project-card">
+                <h4>StoryTone</h4>
+                <span class="project-tag">NLP + Audio AI</span>
+                <p>
+                  An emotion-driven AI music generator that converts narrative
+                  text into evolving background soundscapes. It analyzes a
+                  story sentence by sentence, detects emotional shifts, maps
+                  them to mood-specific audio, and stitches the generated
+                  segments into a continuous soundtrack.
+                </p>
+                <ul class="project-details">
+                  <li>Transformer-based emotion detection</li>
+                  <li>Custom audio synthesis with NumPy, SciPy, and pydub</li>
+                  <li>Streamlit interface with downloadable WAV output</li>
+                </ul>
+                <div class="project-actions">
+                  <a
+                    href="https://github.com/samad-esc/StoryTone"
+                    target="_blank"
+                    class="project-link"
+                    data-icon="github"
+                    aria-label="View StoryTone on GitHub"
+                  ></a>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-md-6">
+              <article class="project-card">
+                <h4>Flow State Classifier</h4>
+                <span class="project-tag">Behavioral ML</span>
+                <p>
+                  A Windows-based desktop productivity monitoring system that
+                  tracks foreground application usage locally, predicts the
+                  next likely app, and classifies user state as focused or
+                  distracted while keeping processing offline and privacy-safe.
+                </p>
+                <ul class="project-details">
+                  <li>Markov Chain model for top-3 next-app prediction</li>
+                  <li>XGBoost classifier for focused/distracted states</li>
+                  <li>Tkinter UI, SQLite storage, psutil, and pywin32</li>
+                </ul>
+                <div class="project-actions">
+                  <a
+                    href="https://github.com/Kartikey-1001/Flow-State-Classification-MVP"
+                    target="_blank"
+                    class="project-link"
+                    data-icon="github"
+                    aria-label="View Flow State Classifier on GitHub"
+                  ></a>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-md-6">
+              <article class="project-card">
+                <h4>Handwritten Notes Summarizer</h4>
+                <span class="project-tag">OCR + RAG</span>
+                <p>
+                  A lightweight application that turns handwritten notes from
+                  images or scanned PDFs into clean summaries. It combines OCR,
+                  semantic retrieval, and Gemini-based summarization to recover
+                  meaning from noisy handwritten text.
+                </p>
+                <ul class="project-details">
+                  <li>Tesseract OCR with image and scanned PDF support</li>
+                  <li>FAISS retrieval pipeline with LangChain</li>
+                  <li>Streamlit single-click upload-to-summary workflow</li>
+                </ul>
+                <div class="project-actions">
+                  <a
+                    href="https://github.com/Kartikey-1001/Handwritten-Summarizer"
+                    target="_blank"
+                    class="project-link"
+                    data-icon="github"
+                    aria-label="View Handwritten Notes Summarizer on GitHub"
+                  ></a>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-md-6">
+              <article class="project-card">
+                <h4>Weather Prediction</h4>
+                <span class="project-tag">Forecasting</span>
+                <p>
+                  An end-to-end Flask web application for predicting tomorrow's
+                  rain, maximum temperature, and precipitation for major Indian
+                  cities using historical Kaggle data, real-time OpenWeather
+                  inputs, and trained machine learning models.
+                </p>
+                <ul class="project-details">
+                  <li>Random Forest models for classification and regression</li>
+                  <li>City-wise preprocessing, feature engineering, and saved models</li>
+                  <li>Bootstrap UI with Render/Gunicorn deployment readiness</li>
+                </ul>
+                <div class="project-actions">
+                  <a
+                    href="https://github.com/Kartikey-1001/Weather-Prediction"
+                    target="_blank"
+                    class="project-link"
+                    data-icon="github"
+                    aria-label="View Weather Prediction on GitHub"
+                  ></a>
+                </div>
+              </article>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- CERTIFICATIONS -->
-    <section
-      id="certifications"
-      class="section bg-light"
-      style="background-color: #eef2f7; margin: 0"
-    >
-      <div class="container">
-        <h2 class="text-center">Awards & Certifications</h2>
+      <section id="skills" class="portfolio-section">
+        <div class="container skills-container">
+          <div class="skills-shell" id="skills-root" aria-live="polite"></div>
+        </div>
+      </section>
 
-        <div class="row text-center">
-          <div class="col-md-4">
-            <div class="cert-card">
-              <img src="img/cert1.jpeg" alt="Machine Learning Certificate" />
-              <p>
-                Emerging Nanoscale Semiconductor Devices & Integration with
-                Machine Learning
-              </p>
-            </div>
+      <section id="responsibility" class="portfolio-section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Leadership</p>
+            <h2>Position of Responsibility</h2>
           </div>
 
-          <div class="col-md-4">
-            <div class="cert-card">
-              <img src="img/cert3.png" alt="Robotics Certificate" />
-              <p>Robotics Workshop & Drone session</p>
-            </div>
+          <div class="por-list">
+            <article class="por-card">
+              <div class="por-date">Aug 2025 - Present</div>
+              <div class="por-body">
+                <div class="por-org-banner">
+                  <span>Student Technical Club</span>
+                  <strong>Machine Learning Club, NIT Silchar</strong>
+                </div>
+                <div class="role-progression">
+                  <div class="progress-role current">
+                    <span class="progress-dot"></span>
+                    <div>
+                      <h4>Executive Head</h4>
+                      <p class="por-org">May 2026 - Present</p>
+                    </div>
+                  </div>
+
+                  <div class="progress-role previous">
+                    <span class="progress-dot"></span>
+                    <div>
+                      <h4>Executive Member</h4>
+                      <p class="por-org">Aug 2025 - May 2026</p>
+                    </div>
+                  </div>
+                </div>
+
+                <p>
+                  Contributing to club leadership through coordination of AI/ML activities, technical events, and peer learning initiatives.
+                </p>
+              </div>
+            </article>
+
+            <article class="por-card">
+              <div class="por-date">Aug 2025 - May 2026</div>
+              <div class="por-body">
+                <div class="por-org-banner">
+                  <span>Branch Society</span>
+                  <strong>Electronics and Communication Society, NIT Silchar</strong>
+                </div>
+                <div class="role-progression single-role">
+                  <div class="progress-role previous">
+                    <span class="progress-dot"></span>
+                    <div>
+                      <h4>Junior Literary & PR Member</h4>
+                      <p class="por-org">Aug 2025 - May 2026</p>
+                    </div>
+                  </div>
+                </div>
+                <p>
+                  Supporting the Electronics and Communication Society through event coordination, communications, and initiatives that foster student participation and collaboration.
+                </p>
+              </div>
+            </article>
+
+            <article class="por-card">
+              <div class="por-date">Sept 2024 - May 2026</div>
+              <div class="por-body">
+                <div class="por-org-banner">
+                  <span>Community Service</span>
+                  <strong>National Service Scheme, NIT Silchar</strong>
+                </div>
+                <div class="role-progression single-role">
+                  <div class="progress-role previous">
+                    <span class="progress-dot"></span>
+                    <div>
+                      <h4>Volunteer</h4>
+                      <p class="por-org">Sept 2024 - May 2026</p>
+                    </div>
+                  </div>
+                </div>
+                <p>
+                  Participating in service-oriented activities and campus
+                  initiatives through the National Service Scheme.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!--
+      <section id="certifications" class="portfolio-section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Recognition</p>
+            <h2>Awards & Certifications</h2>
           </div>
 
-          <div class="col-md-4">
-            <div class="cert-card">
-              <img src="img/cert2.jpg" alt="SOF-IMO Certificate" />
-              <p>SOF- International Mathematics Olympiad</p>
+          <div class="row text-center">
+            <div class="col-md-4">
+              <div class="cert-card">
+                <img src="img/cert1.jpeg" alt="Machine Learning Certificate" />
+                <p>
+                  Emerging Nanoscale Semiconductor Devices & Integration with
+                  Machine Learning
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="cert-card">
+                <img src="img/cert3.png" alt="Robotics Certificate" />
+                <p>Robotics Workshop & Drone session</p>
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="cert-card">
+                <img src="img/cert2.jpg" alt="SOF-IMO Certificate" />
+                <p>SOF - International Mathematics Olympiad</p>
+              </div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+      -->
+    </main>
 
-    <!-- FOOTER -->
     <footer id="site-footer">
-      <div class="container text-center">
-        <p>&copy; 2025 Kartikey Agrawal · NIT Silchar</p>
-        <p>
-          <a href="https://github.com/Kartikey-1001" target="_blank"
-            ><i class="ion-social-github" style="font-size: 20px"></i
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <h2>Kartikey Agrawal</h2>
+          <p>Electronics &amp; Communication Engineering</p>
+          <p>NIT Silchar</p>
+        </div>
+
+        <div class="footer-socials" aria-label="Social links">
+          <a
+            href="resume/Kartikey_resume.pdf"
+            target="_blank"
+            
+            aria-label="instagram"
+          > <i class="icon ion-social-instagram"></i></a>
+          <a
+            href="https://github.com/Kartikey-1001"
+            target="_blank"
+            data-icon="github"
+            aria-label="GitHub"
           ></a>
           <a
             href="https://www.linkedin.com/in/kartikey-10-agrawal/"
             target="_blank"
-            ><i class="ion-social-linkedin" style="font-size: 20px"></i
+            data-icon="linkedin"
+            aria-label="LinkedIn"
           ></a>
-          <a href="https://x.com/Kartikey295" target="_blank"
-            ><i class="ion-social-twitter" style="font-size: 20px"></i
+          <a
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=kartikeyagrwal806@gmail.com"
+            target="_blank"
+            data-icon="mail"
+            aria-label="Email Kartikey Agrawal"
           ></a>
-        </p>
+          
+        </div>
+
+        <p class="footer-copy">&copy; 2025 Kartikey Agrawal</p>
       </div>
     </footer>
- 
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
 
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <script>
+      (function () {
+        var iconPaths = {
+          house:
+            '<path d="m3 10 9-7 9 7"></path><path d="M5 10v10h14V10"></path><path d="M9 20v-6h6v6"></path>',
+          briefcase:
+            '<path d="M10 6V5a2 2 0 0 1 2-2h0a2 2 0 0 1 2 2v1"></path><rect x="3" y="6" width="18" height="14" rx="2"></rect><path d="M3 12h18"></path>',
+          folderGit:
+            '<path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"></path><circle cx="12" cy="13" r="1.5"></circle><path d="M12 14.5v3"></path><path d="M12 11.5V9"></path>',
+          users:
+            '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path>',
+          fileText:
+            '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"></path><path d="M14 2v6h6"></path><path d="M16 13H8"></path><path d="M16 17H8"></path><path d="M10 9H8"></path>',
+          github:
+            '<path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.3-.77 2.1"></path><path d="M9 18c-4.51 2-5-2-7-2"></path>',
+          linkedin:
+            '<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6Z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle>',
+          mail:
+            '<rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path>',
+          mapPin:
+            '<path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle>',
+          calendar:
+            '<path d="M8 2v4"></path><path d="M16 2v4"></path><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M3 10h18"></path>',
+          building:
+            '<rect x="4" y="2" width="16" height="20" rx="2"></rect><path d="M9 22v-4h6v4"></path><path d="M8 6h.01"></path><path d="M16 6h.01"></path><path d="M8 10h.01"></path><path d="M16 10h.01"></path><path d="M8 14h.01"></path><path d="M16 14h.01"></path>',
+          badgeCheck:
+            '<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.78 4.78 4 4 0 0 1-6.74 0 4 4 0 0 1-4.78-4.78 4 4 0 0 1 0-6.75Z"></path><path d="m9 12 2 2 4-4"></path>',
+          clock:
+            '<circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path>',
+          graduation:
+            '<path d="m22 10-10-5-10 5 10 5 10-5Z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path>',
+          external:
+            '<path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>',
+          code2:
+            '<path d="m18 16 4-4-4-4"></path><path d="m6 8-4 4 4 4"></path><path d="m14.5 4-5 16"></path>',
+          crown:
+            '<path d="m2 5 5 5 5-8 5 8 5-5-2 14H4Z"></path>',
+          user:
+            '<path d="M19 21a7 7 0 0 0-14 0"></path><circle cx="12" cy="7" r="4"></circle>',
+          handshake:
+            '<path d="m11 17 2 2a2.8 2.8 0 0 0 4 0l4-4"></path><path d="m14 14 2 2"></path><path d="m17 11 2 2"></path><path d="m3 7 4-4 5 5"></path><path d="m21 7-4-4-5 5"></path><path d="m3 7 7 7"></path>',
+          wrench:
+            '<path d="M14.7 6.3a4 4 0 0 0-5 5L2 19l3 3 7.7-7.7a4 4 0 0 0 5-5l-2.8 2.8-2.1-2.1Z"></path>',
+          microchip:
+            '<rect x="6" y="6" width="12" height="12" rx="2"></rect><path d="M9 2v4"></path><path d="M15 2v4"></path><path d="M9 18v4"></path><path d="M15 18v4"></path><path d="M18 9h4"></path><path d="M18 15h4"></path><path d="M2 9h4"></path><path d="M2 15h4"></path>',
+          cpu:
+            '<rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="9" y="9" width="6" height="6"></rect><path d="M9 1v3"></path><path d="M15 1v3"></path><path d="M9 20v3"></path><path d="M15 20v3"></path><path d="M20 9h3"></path><path d="M20 14h3"></path><path d="M1 9h3"></path><path d="M1 14h3"></path>',
+          circuit:
+            '<path d="M6 5a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z"></path><path d="M18 15a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z"></path><path d="M6 9v3a2 2 0 0 0 2 2h8a2 2 0 0 1 2 2v-1"></path><path d="M18 15V9a2 2 0 0 0-2-2h-4"></path><path d="M12 3v8"></path><path d="M8 3h8"></path>',
+          radio:
+            '<path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"></path><path d="M7.8 16.2a6 6 0 0 1 0-8.5"></path><circle cx="12" cy="12" r="2"></circle><path d="M16.2 7.8a6 6 0 0 1 0 8.5"></path><path d="M19.1 4.9c3.9 3.9 3.9 10.2 0 14.1"></path>',
+          code:
+            '<path d="m18 16 4-4-4-4"></path><path d="m6 8-4 4 4 4"></path><path d="m14.5 4-5 16"></path>',
+          brain:
+            '<path d="M12 5a3 3 0 0 0-5.8-1"></path><path d="M12 5a3 3 0 0 1 5.8-1"></path><path d="M7.5 8A3.5 3.5 0 0 0 4 11.5"></path><path d="M16.5 8A3.5 3.5 0 0 1 20 11.5"></path><path d="M4 11.5A3.5 3.5 0 0 0 7.5 15"></path><path d="M20 11.5A3.5 3.5 0 0 1 16.5 15"></path><path d="M12 5v14"></path><path d="M8 19a4 4 0 0 1-1-7.9"></path><path d="M16 19a4 4 0 0 0 1-7.9"></path>',
+          database:
+            '<ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5"></path><path d="M3 12c0 1.7 4 3 9 3s9-1.3 9-3"></path>',
+          server:
+            '<rect x="3" y="4" width="18" height="8" rx="2"></rect><rect x="3" y="12" width="18" height="8" rx="2"></rect><path d="M7 8h.01"></path><path d="M7 16h.01"></path>',
+          workflow:
+            '<rect x="3" y="3" width="6" height="6" rx="1"></rect><rect x="15" y="15" width="6" height="6" rx="1"></rect><path d="M9 6h6a3 3 0 0 1 3 3v6"></path><path d="M15 18H9a3 3 0 0 1-3-3V9"></path>'
+        };
 
-	<script>
-  $(document).ready(function () {
-    $('#main-nav a').on('click', function () {
-      if ($('.navbar-toggle').is(':visible')) {
-        $('#main-nav').collapse('hide');
-      }
-    });
-  });
-</script>
+        var skillSections = [
+          {
+            label: "Hardware & Electronics",
+            title: "Circuit, Silicon & Embedded Foundations",
+            cards: [
+              {
+                title: "Embedded Systems",
+                icon: "cpu",
+                skills: [
+                  "MSP430F5529",
+                  "Raspberry Pi 4",
+                  "UART",
+                  "SPI",
+                  "I2C",
+                  "PWM",
+                  "Timers",
+                  "Interrupts",
+                  "GPIO",
+                  "Code Composer Studio"
+                ]
+              },
+              {
+                title: "VLSI Fundamentals",
+                icon: "circuit",
+                skills: [
+                  "CMOS Basics",
+                  "Digital Logic",
+                  "Timing Analysis",
+                  "FSM Design",
+                  "Sequential Logic",
+                  "Combinational Logic",
+                  "Logic Gates"
+                ]
+              },
+              {
+                title: "Digital Electronics",
+                icon: "workflow",
+                skills: [
+                  "Flip-Flops",
+                  "Registers",
+                  "Counters",
+                  "Multiplexers",
+                  "FSM",
+                  "Karnaugh Maps",
+                  "Boolean Algebra"
+                ]
+              },
+              {
+                title: "Signals & Communication",
+                icon: "radio",
+                skills: [
+                  "Fourier Transform",
+                  "AM/FM",
+                  "Sampling",
+                  "Noise Analysis",
+                  "Analog Communication",
+                  "Signal Processing"
+                ]
+              }
+            ]
+          },
+          {
+            label: "Software, AI & Development",
+            title: "Programming, Models, Data & Tooling",
+            cards: [
+              {
+                title: "Programming Languages",
+                icon: "code",
+                skills: ["C", "C++", "Python", "SQL", "JavaScript"]
+              },
+              {
+                title: "Machine Learning",
+                icon: "brain",
+                skills: [
+                  "Scikit-learn",
+                  "Random Forest",
+                  "SVM",
+                  "Logistic Regression",
+                  "XGBoost",
+                  "LightGBM"
+                ]
+              },
+              {
+                title: "Deep Learning",
+                icon: "brain",
+                skills: ["CNN", "LSTM", "TensorFlow", "PyTorch"]
+              },
+              {
+                title: "Data Science",
+                icon: "database",
+                skills: [
+                  "Pandas",
+                  "NumPy",
+                  "Matplotlib",
+                  "Feature Engineering",
+                  "Data Preprocessing"
+                ]
+              },
+              {
+                title: "Backend & Deployment",
+                icon: "server",
+                skills: [
+                  "Flask",
+                  "FastAPI",
+                  "REST APIs",
+                  "React",
+                  "Git",
+                  "GitHub",
+                  "Vercel"
+                ]
+              },
+              {
+                title: "Developer Tools",
+                icon: "workflow",
+                skills: [
+                  "Git",
+                  "GitHub",
+                  "Linux",
+                  "VS Code",
+                  "Code Composer Studio",
+                  "Jupyter Notebook",
+                  "Google Colab"
+                ]
+              }
+            ]
+          }
+        ];
 
+        function icon(name) {
+          return (
+            '<svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
+            iconPaths[name] +
+            "</svg>"
+          );
+        }
 
+        function uiIcon(name) {
+          if (!iconPaths[name]) {
+            return "";
+          }
+
+          return (
+            '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
+            iconPaths[name] +
+            "</svg>"
+          );
+        }
+
+        function prependIcon(element, name) {
+          if (!element || element.querySelector(".icon")) {
+            return;
+          }
+
+          element.insertAdjacentHTML("afterbegin", uiIcon(name));
+        }
+
+        function renderDataIcons() {
+          document.querySelectorAll("[data-icon]").forEach(function (element) {
+            var iconName = element.getAttribute("data-icon");
+
+            if (element.querySelector(".icon")) {
+              return;
+            }
+
+            if (
+              element.classList.contains("stat-icon") ||
+              element.classList.contains("card-icon") ||
+              element.classList.contains("project-link") ||
+              element.parentNode.classList.contains("footer-socials")
+            ) {
+              element.innerHTML = uiIcon(iconName) + element.innerHTML;
+              return;
+            }
+
+            element.insertAdjacentHTML("afterbegin", uiIcon(iconName));
+          });
+        }
+
+        function decorateStaticContent() {
+          var sectionIcons = {
+            home: "cpu",
+            experience: "briefcase",
+            projects: "folderGit",
+            responsibility: "users"
+          };
+          var navIcons = {
+            experience: "briefcase",
+            projects: "folderGit",
+            skills: "cpu",
+            responsibility: "users",
+          };
+          var projectIcons = {
+            StoryTone: "brain",
+            "Flow State Classifier": "cpu",
+            "Handwritten Notes Summarizer": "fileText",
+            "Weather Prediction": "database"
+          };
+
+          Object.keys(sectionIcons).forEach(function (sectionId) {
+            var heading =
+              sectionId === "home"
+                ? document.querySelector(".home-heading h2")
+                : document.querySelector("#" + sectionId + " .section-heading h2");
+
+            if (heading && !heading.querySelector(".section-icon")) {
+              heading.insertAdjacentHTML(
+                "afterbegin",
+                '<span class="section-icon">' + uiIcon(sectionIcons[sectionId]) + "</span>"
+              );
+            }
+          });
+
+          document.querySelectorAll("#main-nav .nav-tab[data-section]").forEach(function (link) {
+            prependIcon(link, navIcons[link.getAttribute("data-section")]);
+          });
+
+          document.querySelectorAll(".project-card h4").forEach(function (title) {
+            var key = title.textContent.trim();
+
+            if (!title.querySelector(".card-icon")) {
+              title.insertAdjacentHTML(
+                "afterbegin",
+                '<span class="card-icon">' + uiIcon(projectIcons[key] || "code2") + "</span>"
+              );
+            }
+          });
+
+          document.querySelectorAll(".por-date").forEach(function (date) {
+            prependIcon(date, "calendar");
+          });
+
+          document.querySelectorAll(".experience-list .por-org-banner strong").forEach(function (org) {
+            prependIcon(org, "building");
+          });
+
+          document.querySelectorAll("#responsibility .por-org-banner strong").forEach(function (org) {
+            prependIcon(org, "building");
+          });
+
+          document.querySelectorAll(".progress-role").forEach(function (role) {
+            var title = role.querySelector("h4");
+            var dot = role.querySelector(".progress-dot");
+            var iconName = "badgeCheck";
+
+            if (role.classList.contains("previous")) {
+              iconName = "user";
+            } else if (title && title.textContent.indexOf("Executive Head") > -1) {
+              iconName = "badgeCheck";
+            } else if (title && title.textContent.indexOf("Volunteer") > -1) {
+              iconName = "handshake";
+            } else if (title && title.textContent.indexOf("Intern") > -1) {
+              iconName = "briefcase";
+            }
+
+            if (dot && !dot.querySelector(".icon")) {
+              dot.innerHTML = uiIcon(iconName);
+            }
+          });
+        }
+
+        function skillChip(label) {
+          return '<span class="skill-chip">' + label + "</span>";
+        }
+
+        function skillCard(card, index) {
+          return (
+            '<article class="skill-block" style="--skill-delay:' +
+            index * 70 +
+            'ms">' +
+            '<div class="skill-card-title">' +
+            icon(card.icon) +
+            "<h4>" +
+            card.title +
+            "</h4>" +
+            "</div>" +
+            '<div class="skill-chip-list">' +
+            card.skills.map(skillChip).join("") +
+            "</div>" +
+            "</article>"
+          );
+        }
+
+        function skillSection(section, sectionIndex) {
+          return (
+            '<section class="skill-section" aria-labelledby="skill-section-' +
+            sectionIndex +
+            '">' +
+            '<div class="skill-section-heading">' +
+            '<p class="skill-kicker">' +
+            section.label +
+            "</p>" +
+            '<h3 id="skill-section-' +
+            sectionIndex +
+            '">' +
+            section.title +
+            "</h3>" +
+            '<span class="skill-divider" aria-hidden="true"></span>' +
+            "</div>" +
+            '<div class="skills-grid">' +
+            section.cards.map(skillCard).join("") +
+            "</div>" +
+            "</section>"
+          );
+        }
+
+        function renderSkills() {
+          var root = document.getElementById("skills-root");
+
+          if (!root) {
+            return;
+          }
+
+          root.innerHTML =
+            '<header class="skills-hero">' +
+            '<p class="eyebrow">Skills</p>' +
+            '<h2><span class="section-icon">' +
+            uiIcon("cpu") +
+            "</span>Technical Stack</h2>" +
+            "</header>" +
+            skillSections.map(skillSection).join("");
+        }
+
+        function showSection(sectionId) {
+          var target =
+            document.getElementById(sectionId) || document.getElementById("home");
+          var sections = document.querySelectorAll(".portfolio-section");
+          var navItems = document.querySelectorAll("#main-nav li");
+
+          sections.forEach(function (section) {
+            section.classList.toggle("active", section === target);
+          });
+
+          navItems.forEach(function (item) {
+            var link = item.querySelector(".nav-tab");
+            item.classList.toggle(
+              "active",
+              link && link.getAttribute("data-section") === target.id
+            );
+          });
+
+          window.scrollTo(0, 0);
+        }
+
+        renderSkills();
+        decorateStaticContent();
+        renderDataIcons();
+
+        document.querySelectorAll(".nav-tab").forEach(function (tab) {
+          tab.addEventListener("click", function (event) {
+            event.preventDefault();
+            var sectionId = tab.getAttribute("data-section");
+
+            showSection(sectionId);
+            history.replaceState(null, "", "#" + sectionId);
+
+            if (
+              window.jQuery &&
+              $.fn.collapse &&
+              $(".navbar-toggle").is(":visible")
+            ) {
+              $("#main-nav").collapse("hide");
+            } else {
+              document.getElementById("main-nav").classList.remove("in");
+            }
+          });
+        });
+
+        document
+          .querySelector(".navbar-toggle")
+          .addEventListener("click", function (event) {
+            if (!window.jQuery || !$.fn.collapse) {
+              event.preventDefault();
+              event.stopPropagation();
+              document.getElementById("main-nav").classList.toggle("in");
+            }
+          });
+
+        showSection(window.location.hash.replace("#", "") || "home");
+      })();
+    </script>
   </body>
 </html>
